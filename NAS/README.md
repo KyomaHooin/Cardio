@@ -39,6 +39,13 @@ log-append /var/log/openvpn.log
 keepalive 10 120
 #plugin /var/packages/VPNCenter/target/lib/radiusplugin.so ...
 </pre>
+TODO
+<pre>
+- upgrade cygwin binary
+- refactor code(option, token, logic, struct)
+- --no-user --no-group --no-perm -W
+- "A/B sites" to JSON
+</pre>
 FILE
 <pre>
                bin/ - Cygwin lib/binary.
