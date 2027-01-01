@@ -41,10 +41,29 @@ keepalive 10 120
 </pre>
 TODO
 <pre>
-- upgrade cygwin binary
-- refactor code(option, token, logic, struct)
-- --no-user --no-group --no-perm -W
-- "A/B sites" to JSON
+- upgrade cygwin binary(rsync-3.3.0-1, openssh-10.7p2-1):
+
+  update:
+    cygcrypto-3.dll *
+    cygwin1.dll *
+    cygiconv-2.dll *
+    cyglz4-1.dll *
+    cygzstd-1.dll *
+    cygxxhash-0.dll *
+    cyggssapi_krb5-2.dll *
+    cygz.dll *
+    cyggcc_s-seh-1.dll *
+    
+  obsolate:
+    cygcom_err-2.dll
+    cygcrypto-1.1.dll
+    cygintl-8.dll
+    cygk5crypto-3.dll
+    cygkrb5-3.dll
+    cygkrb5support-0.dll
+
+- refactor code: $ption, $token, JSON
+- rsync tune: --no-user --no-group --no-perm -W
 </pre>
 FILE
 <pre>
