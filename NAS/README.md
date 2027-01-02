@@ -7,8 +7,11 @@ Secure Rsync NAS GUI for Win64-bit OS for Synology DS118j.
 
 TODO
 <pre>
-- Wireguard
-- S70 archiving SW
+-refactor code: $ption, $token, JSON
+-rsync tune: --no-user --no-group --no-perm -W
+-restore rsync -r --list -only user@remote:/dir TreeView
+-threaded parallel backup
+-wireguard kernel module
 </pre>
 UART
 <pre>
@@ -38,11 +41,6 @@ chown backup:users authorized_keys
 log-append /var/log/openvpn.log
 keepalive 10 120
 #plugin /var/packages/VPNCenter/target/lib/radiusplugin.so ...
-</pre>
-TODO
-<pre>
-- refactor code: $ption, $token, JSON
-- rsync tune: --no-user --no-group --no-perm -W
 </pre>
 FILE
 <pre>
